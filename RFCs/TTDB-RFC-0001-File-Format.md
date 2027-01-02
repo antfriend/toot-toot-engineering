@@ -1,6 +1,6 @@
 # TTDB-RFC-0001: File Format and Sections
 
-**Version:** 1.0
+**Version:** 1.1
 **Status:** Stable
 **RFC Number:** 0001
 **Project:** toot-toot-engineering
@@ -23,11 +23,47 @@ When using Markdown, a valid TTDB file MUST contain, in order:
 3) A fenced `cursor` block with selection state.
 4) One or more record sections separated by `---`.
 
+One block of YAML frontmatter MAY stand before the title line (§1.1).
+
 When using LaTeX, a valid TTDB file MUST contain the same logical sections
 as above, expressed as LaTeX environments or comment blocks. The environment
 names and exact syntax are implementation-defined, but MUST be deterministic.
 
 Unknown sections MAY appear and MUST be ignored by strict parsers.
+
+### 1.1 Frontmatter
+A Markdown TTDB MAY begin with one block of YAML frontmatter:
+
+```
+---
+id: https://example.org/stores/my-store
+title: "My Store"
+---
+
+# My Store
+```
+
+Rules:
+- Its first `---` MUST be the first line of the file, with nothing before it. The
+  block ends at the next line that is `---`. The title line comes after it.
+- Its content MUST be valid YAML in which no line begins with `@` or `#`. Simple
+  parsers find records by the one and the title by the other. A YAML comment can
+  be indented, or follow a value.
+- It is not a record, and its `---` lines do not separate records. Parsers MUST
+  skip it, but MAY read keys that they know.
+- Where it disagrees with the title line, `mmpdb` or `cursor`, those take
+  precedence.
+- Implementations that update the file MUST leave it unchanged and in its place,
+  unless they know the format it belongs to.
+
+With such a block, one file can be a TTDB and something else as well. The DataBook
+format of the W3C Holon Community Group, for example, puts one first: a TTDB that
+has it is also a DataBook if it meets the rest of that format.
+
+Note: some web hosts turn a Markdown file that has frontmatter into an HTML page
+and no longer serve the file itself, so that programs cannot fetch it. GitHub Pages
+does so by default, because it builds sites with Jekyll. An empty file named
+`.nojekyll` at the root of the site switches that off.
 
 ---
 
@@ -102,5 +138,13 @@ Rules:
 ## 5. Compatibility
 - Implementations MUST preserve unknown content when updating the file.
 - Implementations SHOULD use stable ordering when re-serializing.
+
+---
+
+## 6. Changelog
+- **1.1** (2027-01-02) — Added §1.1: one block of YAML frontmatter may stand before
+  the title line, which 1.0 left open. Files without one are read and written as
+  before.
+- **1.0** — Initial.
 
 End TTDB-RFC-0001

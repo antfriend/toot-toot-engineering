@@ -8,6 +8,7 @@
 **Depends on:** TTN-RFC-0001 (Core Mesh Specification), TTN-RFC-0004 (Semantic Compression)
 **Author:** antfriend
 **Created:** 2026-04-16
+**License:** CC0-1.0
 
 This RFC defines a minimal, deterministic LoRa framing format for devices that are not running Meshtastic but must exchange short messages with a TTN gateway. It is intended for low-power nodes and constrained firmware.
 

@@ -8,6 +8,7 @@
 **Depends on:** TTN-RFC-0008 (Time-Sync — clock-offset model, reused), TTN-RFC-0001 (Core Semantic Mesh), `toot_network_architecture.md` §3 (toot frame), `hardware_specs.md` (board GPIO)
 **Author:** antfriend
 **Created:** 2026-06-26
+**License:** CC0-1.0
 
 This RFC specifies a **fleet pulse**: a shared ~1 Hz heartbeat that every node fires
 on, in tight phase, *without* a per-beat message on the wire. The **first node up

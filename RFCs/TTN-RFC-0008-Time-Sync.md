@@ -8,6 +8,7 @@
 **Depends on:** TTN-RFC-0007 (Reliable Delivery), TTN-RFC-0001 (Core Semantic Mesh), TTDB-RFC-0001 (File Format), `toot_network_architecture.md` §3 (toot frame)
 **Author:** antfriend
 **Created:** 2026-06-22
+**License:** CC0-1.0
 
 This RFC specifies how the laptop orchestrator establishes a **shared wall clock**
 across the 3-node fleet (laptop + V4-A bridge + K10 percept) without an RTC or NTP

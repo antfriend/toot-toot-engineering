@@ -23,6 +23,7 @@ TTDB-RFC-0004 (Event ID and Collision), TTDB-RFC-0005 (TBEW)
 normative half — the same pairing `ttn-semantic-positioning.md` has with TTN-RFC-0011)
 **Author:** antfriend
 **Created:** 2026-08-07
+**License:** CC0-1.0
 
 This RFC defines two memory disciplines for a TTDB — **append-only evidence** and
 **decaying fields** — requires every lane to declare which one it is, and specifies the

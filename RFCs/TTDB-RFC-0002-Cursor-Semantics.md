@@ -8,6 +8,7 @@
 **Depends on:** TTDB-RFC-0001 (File Format)
 **Author:** antfriend
 **Created:** 2026-03-20
+**License:** CC0-1.0
 
 This RFC defines the `cursor` block schema and its deterministic update rules.
 

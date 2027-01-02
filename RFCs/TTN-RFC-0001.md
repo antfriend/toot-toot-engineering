@@ -8,6 +8,7 @@
 **Depends on:** None
 **Author:** antfriend
 **Created:** 2026-04-01
+**License:** CC0-1.0
 
 This RFC defines the canonical behavior, concepts, and etiquette of the Toot Toot Network (TTN).
 

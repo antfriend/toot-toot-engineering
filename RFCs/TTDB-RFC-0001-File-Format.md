@@ -8,6 +8,7 @@
 **Depends on:** None
 **Author:** antfriend
 **Created:** 2026-03-15
+**License:** CC0-1.0
 
 This RFC defines the canonical on-disk format for Toot-Toot Database (TTDB) files.
 

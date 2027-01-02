@@ -8,6 +8,7 @@
 **Depends on:** TTDB-RFC-0001 (File Format), TTDB-RFC-0003 (Typed Edges)
 **Author:** antfriend
 **Created:** 2026-03-30
+**License:** CC0-1.0
 
 This RFC defines record ID assignment and collision resolution for TTDB.
 

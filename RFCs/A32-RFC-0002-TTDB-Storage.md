@@ -8,6 +8,7 @@
 **Depends on:** A32-RFC-0001 (Architecture), TTDB-RFC-0001 (File Format), TTDB-RFC-0002 (Cursor Semantics)
 **Author:** antfriend
 **Created:** 2026-04-20
+**License:** CC0-1.0
 
 This RFC defines how TTDB files (per TTDB-RFC-0001) are stored, loaded, and queried on ESP32 hardware within the Arduino framework.
 

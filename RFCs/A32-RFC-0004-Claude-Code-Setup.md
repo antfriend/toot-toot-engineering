@@ -8,6 +8,7 @@
 **Depends on:** A32-RFC-0001 (Architecture), TTE-RFC-0001 (Workflow and Roles), TTE-RFC-0003 (Definition of Done and Release)
 **Author:** antfriend
 **Created:** 2026-04-24
+**License:** CC0-1.0
 
 This RFC defines how to structure an Agent 32 project for development with Claude Code, including the CLAUDE.md file, project layout, and PlatformIO configuration.
 

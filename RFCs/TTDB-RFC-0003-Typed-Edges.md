@@ -8,6 +8,7 @@
 **Depends on:** TTDB-RFC-0001 (File Format), TTDB-RFC-0002 (Cursor Semantics)
 **Author:** antfriend
 **Created:** 2026-03-25
+**License:** CC0-1.0
 
 This RFC defines typed edge syntax and behavior in TTDB records.
 

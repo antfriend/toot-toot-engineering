@@ -8,6 +8,7 @@
 **Depends on:** TTN-RFC-0001 (Core Mesh Specification), TTN-RFC-0002 (Typed Edges)
 **Author:** antfriend
 **Created:** 2026-04-10
+**License:** CC0-1.0
 
 ---
 

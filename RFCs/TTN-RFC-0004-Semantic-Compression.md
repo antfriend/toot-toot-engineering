@@ -8,6 +8,7 @@
 **Depends on:** TTN-RFC-0001 (Core Mesh Specification), TTN-RFC-0002 (Typed Edges)
 **Author:** antfriend
 **Created:** 2026-04-12
+**License:** CC0-1.0
 
 This RFC defines how rich semantic events are compressed into ultra-low-bandwidth tokens suitable for Meshtastic and other constrained transports.
 

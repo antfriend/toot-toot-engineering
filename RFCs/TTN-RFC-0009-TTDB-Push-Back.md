@@ -4,6 +4,7 @@
 **Depends on:** TTN-RFC-0007 (Reliable Delivery), TTDB-RFC-0007 (Locus Point and
 Dream Cycle), TTN-RFC-0008 (Time-Sync — sync_id exactly-once pattern)
 **Phase:** PLAN.md Phase 6 (Dream Cycle — propagation half)
+**License:** CC0-1.0
 
 ## 1. Motivation
 

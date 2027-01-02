@@ -7,6 +7,7 @@
 **Depends on:** core/general_agent.py, core/goal_agent.py, core/game_registry.py
 **Author:** antfriend + LOCUS
 **Created:** 2026-06-16
+**License:** CC0-1.0
 
 This RFC specifies an **additive, recognition-gated, abortable solver layer** that
 sits *over* the general explorer. It is the disciplined form of "per-instance

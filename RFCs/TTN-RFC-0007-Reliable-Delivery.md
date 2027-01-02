@@ -8,6 +8,7 @@
 **Depends on:** TTN-RFC-0001 (Core Semantic Mesh), `toot_network_architecture.md` §3 (toot frame)
 **Author:** antfriend
 **Created:** 2026-06-22
+**License:** CC0-1.0
 
 This RFC specifies the **reliability layer** for the toot transport: how a sender
 obtains end-to-end confirmation that a toot was delivered, how it retransmits when

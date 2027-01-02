@@ -8,6 +8,7 @@
 **Depends on:** TTDB-RFC-0001 (File Format), TTDB-RFC-0002 (Cursor Semantics), TTDB-RFC-0003 (Typed Edges)
 **Author:** antfriend
 **Created:** 2026-04-18
+**License:** CC0-1.0
 
 This RFC defines the architecture of an Agent 32 application: an autonomous device built on ESP32 hardware using the Arduino framework, with a Toot-Toot Database (TTDB) file as its onboard knowledge base and decision engine.
 
